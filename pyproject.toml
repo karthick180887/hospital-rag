@@ -1,0 +1,25 @@
+[project]
+name = "week5-hospital-rag"
+version = "0.1.0"
+description = "RAG question answering over the fictional Lumera Health knowledge base"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "chromadb",
+  "gradio",
+  "ipykernel",
+  "ipywidgets",
+  "langchain-community",
+  "langchain-core",
+  "langchain-huggingface",
+  "langchain-openai",
+  "langchain-chroma",
+  "langchain-text-splitters",
+  "numpy",
+  "openai",
+  "plotly",
+  "python-dotenv",
+  "scikit-learn",
+  "sentence-transformers",
+  "tiktoken",
+  "nbformat>=5.11.1",
+]
